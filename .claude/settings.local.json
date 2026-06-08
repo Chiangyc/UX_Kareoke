@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/yichen/Desktop/remix_-樂聲-ktv/src -name \"*.png\" -o -name \"*.jpg\" -o -name \"*.jpeg\" -o -name \"*.gif\" 2>/dev/null; find /Users/yichen/Desktop/ -maxdepth 2 -name \"*.png\" -o -name \"*.jpg\" 2>/dev/null | head -20)",
+      "Bash(npm install *)",
+      "Bash(node -e \"require\\('pptxgenjs'\\); console.log\\('ok'\\)\")",
+      "Bash(which libreoffice *)",
+      "Bash(npm run *)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(./node_modules/.bin/vite build *)"
+    ]
+  }
+}
